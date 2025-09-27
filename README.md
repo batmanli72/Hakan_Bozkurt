@@ -14,7 +14,7 @@
 
 <img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif">
 
-🎓 I'm a **Computer Engineering** student focused on **developing myself** in the world of technology!
+🎓 I'm a **Computer Engineering** student focused on **developing myself** in the world of technology !
 
 🚀 I'm interested in a wide range of areas from **algorithm design** to web development, from **mobile applications** to system programming.
 
